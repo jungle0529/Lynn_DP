@@ -11,8 +11,10 @@
 - **STYLE 02 · 84 TYPE — WARM NATURE** : 크림·오크 우드, 세이지·테라코타 포인트
   (안방은 우드 슬랫·업홀스터리 디테일로 격상)
 
-포맷: 미니멀 에디토리얼.
-표지(다크) → DIFFERENT STORIES 인트로 → 스타일 인트로 + 공간 5p → … → 클로징. **총 15p.**
+포맷: 세리프 디스플레이 에디토리얼.
+표지(다크) → DIFFERENT STORIES 인트로(다크) → 스타일 인트로(화이트) + 공간 5p(화이트) → … → 클로징(다크). **총 15p.**
+큰 영문 타이틀·태그라인은 시스템 세리프(Georgia/Times), 본문·라벨은 시스템 산세리프. 컬러칩은 사각형.
+표지 외 페이지는 우하단에 `DISPLAY PROPOSAL BY OLIMPLANET / NN` 표기(인트로=01 부터 시작).
 
 > 참고: 6번째 공간(욕실)은 렌더 원본이 없어 현재 5공간 구성. 욕실 렌더 확보 시
 > `assets/`에 추가하고 `build/gen.py`의 `spaces` 목록에 항목을 넣으면 자동 반영됩니다.
@@ -28,20 +30,22 @@ README.md         이 문서
 
 ## 이미지 매핑 (`assets/<key>.jpg` → 페이지)
 
-| key | 스타일 | 공간 | 페이지 |
-|-----|--------|------|--------|
-| `pop_intro`     | 01 POP | 스타일 인트로 히어로 | 03 |
-| `pop_living`    | 01 POP | 거실 | 04 |
-| `pop_master`    | 01 POP | 안방 | 05 |
-| `pop_room2`     | 01 POP | 방 2 | 06 |
-| `pop_room3`     | 01 POP | 방 3 | 07 |
-| `pop_kitchen`   | 01 POP | 주방 | 08 |
-| `nature_intro`  | 02 NATURE | 스타일 인트로 히어로 | 09 |
-| `nature_living` | 02 NATURE | 거실 | 10 |
-| `nature_master` | 02 NATURE | 안방 (LUXURY) | 11 |
-| `nature_room2`  | 02 NATURE | 방 2 | 12 |
-| `nature_room3`  | 02 NATURE | 방 3 | 13 |
-| `nature_kitchen`| 02 NATURE | 주방 | 14 |
+표지=무번호, 인트로=01부터. (key → 공간 → 푸터 번호)
+
+| key | 스타일 | 공간 | 번호 |
+|-----|--------|------|------|
+| `pop_intro`     | 01 POP | 스타일 인트로 히어로 | 02 |
+| `pop_living`    | 01 POP | 거실 | 03 |
+| `pop_master`    | 01 POP | 방1·안방 | 04 |
+| `pop_room2`     | 01 POP | 방 2 | 05 |
+| `pop_room3`     | 01 POP | 방 3 | 06 |
+| `pop_kitchen`   | 01 POP | 주방 | 07 |
+| `nature_intro`  | 02 NATURE | 스타일 인트로 히어로 | 08 |
+| `nature_living` | 02 NATURE | 거실 | 09 |
+| `nature_master` | 02 NATURE | 방1·안방 (LUXURY) | 10 |
+| `nature_room2`  | 02 NATURE | 방 2 | 11 |
+| `nature_room3`  | 02 NATURE | 방 3 | 12 |
+| `nature_kitchen`| 02 NATURE | 주방 | 13 |
 
 ## 수정법
 
